@@ -55,17 +55,24 @@
 //   )
 // }
 
-import TakingInput from "./Input"
+// import TakingInput from "./Input"
 
-function Neww(){
+// function Neww(){
+//   return (
+//     <div>
+//     <h1>Select</h1>
+//     <TakingInput/>
+//     </div>
+//   )
+// }
+
+import Categories from './Select';
+function Learning(){
   return (
-    <div>
-    <h1>Sign Up</h1>
-    <TakingInput/>
-    </div>
+    <>
+    <h1>Fill out the form</h1>
+    <Categories/>
+    </>
   )
 }
-
-
-
-export default Neww
+export default Learning
