@@ -66,13 +66,46 @@
 //   )
 // }
 
-import Categories from './Select';
-function Learning(){
+// import Categories from './Select';
+// function Learning(){
+//   return (
+//     <>
+//     <h1>Fill out the form</h1>
+//     <Categories/>
+//     </>
+//   )
+// }
+// export default Learning
+
+
+import { useState } from "react";
+import Clock from "./Clock";
+function First(){
+  let [color, setColor]=useState("black")
   return (
     <>
-    <h1>Fill out the form</h1>
-    <Categories/>
+  <div style={{
+    height : "400px" ,
+    width  : "400px" ,
+    border : "solid 2px black",
+    borderRadius : "50%",
+    display : "flex",
+    flexDirection : "column",
+    alignItems : "center",
+    justifyContent : "center"
+       }}    >
+    <h1 style={{fontSize : "50px"}}>Current Time</h1>
+    <Clock colors={color}/>
+    <select onChange={(event)=>{setColor(event.target.value)}} style={{width : "200px", textAlign : "center"}}>
+      <option value="black">Black</option>
+      <option value="red">Red</option>
+      <option value="blue">Blue</option>
+      <option value="green">Green</option>
+
+    </select>
+    </div>
     </>
   )
 }
-export default Learning
+
+export default First
