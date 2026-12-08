@@ -78,34 +78,49 @@
 // export default Learning
 
 
+// import { useState } from "react";
+// import Clock from "./Clock";
+// function First(){
+//   let [color, setColor]=useState("black")
+//   return (
+//     <>
+//   <div style={{
+//     height : "400px" ,
+//     width  : "400px" ,
+//     border : "solid 2px black",
+//     borderRadius : "50%",
+//     display : "flex",
+//     flexDirection : "column",
+//     alignItems : "center",
+//     justifyContent : "center"
+//        }}    >
+//     <h1 style={{fontSize : "50px"}}>Current Time</h1>
+//     <Clock colors={color}/>
+//     <select onChange={(event)=>{setColor(event.target.value)}} style={{width : "200px", textAlign : "center"}}>
+//       <option value="black">Black</option>
+//       <option value="red">Red</option>
+//       <option value="blue">Blue</option>
+//       <option value="green">Green</option>
+
+//     </select>
+//     </div>
+//     </>
+//   )
+// }
+
+// export default First
 import { useState } from "react";
-import Clock from "./Clock";
-function First(){
-  let [color, setColor]=useState("black")
-  return (
-    <>
-  <div style={{
-    height : "400px" ,
-    width  : "400px" ,
-    border : "solid 2px black",
-    borderRadius : "50%",
-    display : "flex",
-    flexDirection : "column",
-    alignItems : "center",
-    justifyContent : "center"
-       }}    >
-    <h1 style={{fontSize : "50px"}}>Current Time</h1>
-    <Clock colors={color}/>
-    <select onChange={(event)=>{setColor(event.target.value)}} style={{width : "200px", textAlign : "center"}}>
-      <option value="black">Black</option>
-      <option value="red">Red</option>
-      <option value="blue">Blue</option>
-      <option value="green">Green</option>
+import User from "./user.jsx";
 
-    </select>
-    </div>
-    </>
-  )
+function MainUser(){
+   const [textColor, setTextColor]=useState("black")
+   const [bgColor, setBgColor]=useState("yellow")
+return (
+   <>
+   <button onClick={()=>{setTextColor("red"); setBgColor("skyblue")}} value={"red"}>Red</button>
+   <button onClick={()=>{setTextColor("blue"); setBgColor("pink")}} value={"white"}>Blue</button>
+   <User textColor={textColor} bgColor={bgColor}/>
+   </>
+)
 }
-
-export default First
+export default MainUser
