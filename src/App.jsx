@@ -109,18 +109,29 @@
 // }
 
 // export default First
-import { useState } from "react";
-import User from "./user.jsx";
+// import { useState } from "react";
+// import User from "./user.jsx";
 
-function MainUser(){
-   const [textColor, setTextColor]=useState("black")
-   const [bgColor, setBgColor]=useState("yellow")
-return (
-   <>
-   <button onClick={()=>{setTextColor("red"); setBgColor("skyblue")}} value={"red"}>Red</button>
-   <button onClick={()=>{setTextColor("blue"); setBgColor("pink")}} value={"white"}>Blue</button>
-   <User textColor={textColor} bgColor={bgColor}/>
-   </>
-)
+// function MainUser(){
+//    const [textColor, setTextColor]=useState("black")
+//    const [bgColor, setBgColor]=useState("yellow")
+// return (
+//    <>
+//    <button onClick={()=>{setTextColor("red"); setBgColor("skyblue")}} value={"red"}>Red</button>
+//    <button onClick={()=>{setTextColor("blue"); setBgColor("pink")}} value={"white"}>Blue</button>
+//    <User textColor={textColor} bgColor={bgColor}/>
+//    </>
+// )
+// }
+// export default MainUser
+import MyForm from "./Form"
+
+function Main(){
+   return (
+      <>
+      <h1>SignUp</h1>
+      <MyForm/>
+      </>
+   )
 }
-export default MainUser
+export default Main
